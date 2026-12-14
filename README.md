@@ -1,171 +1,92 @@
+<div align="center">
 
+# Harish Kumar P
 
-# 👋 HI, I'M HARISH KUMAR P
+### Final-year CSE (Big Data Analytics) · Aspiring Data Analyst
 
-### 💻 CSE • BIG DATA ANALYTICS | ASPIRING DATA ANALYST
+**Turning raw data into decisions — Python · SQL · Big Data · ML**
 
-**Turning Data Into Insights | Building Skills Into Solutions**
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Aspiring+Data+Analyst;Big+Data+Analytics+Enthusiast;Python+%7C+SQL+%7C+Power+BI;Exploring+Machine+Learning;Always+Learning.+Always+Building." alt="Typing SVG"/>
-
-<br/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-hk6200492--code-181717?style=for-the-badge&logo=github)](https://github.com/hk6200492-code)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/harishkumar-bda/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live_Site-D97706?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hk6200492-code.github.io/harish9876-portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harishkumar-bda/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-Practice-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Tfnw0tfuKP/)
+[![Email](https://img.shields.io/badge/Email-hk6200492%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hk6200492@gmail.com)
 
 </div>
 
 ---
 
-## 👨‍💻 ABOUT ME
+## About
+
+Final-year B.Tech Computer Science & Engineering (Big Data Analytics) student at **SRM Institute of Science and Technology, Tiruchirappalli** (2023–2027 · CGPA 7.51/10).
+
+I build data products end to end: cleaning and modelling data, dashboards that explain it, and ML/LLM tools that act on it. Currently open to **data analytics internships and entry-level roles**.
 
 ```yaml
-name: Harish Kumar P
-education: B.Tech - Computer Science and Engineering
-specialization: Big Data Analytics
-university: SRM Institute of Science and Technology, Tiruchirappalli
-career_goal: Aspiring Data Analyst
-
-interests:
-  - Data Analytics
-  - Big Data Technologies
-  - Data Science
-  - Artificial Intelligence
-  - Machine Learning
-
-Skills:
-  - Python
-  - SQL
-  - Power BI
-  - Machine Learning
-  - Data Visualization
-
-looking_for:
-  - Data Analytics Internships
-  - Real-world Projects
-  - Learning Opportunities
+focus: [Data Analytics, Big Data, Machine Learning, Generative AI]
+building: [Interactive dashboards, OCR + local-LLM feedback tools, GIS resource intelligence]
+open_to: [Internships, Entry-level Data Analyst roles, Real-world projects]
 ```
 
-🎯 Passionate about transforming raw data into meaningful insights.
-
-🚀 Interested in solving real-world problems using data and technology.
-
-📊 Continuously improving my analytical and programming skills.
-
 ---
 
-## 🛠️ TECH STACK & TECHNOLOGIES
+## Featured projects
 
-### Programming Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,c,java,mysql" />
-</p>
-
-### Data Analytics & Libraries
-
-<p>
-<img src="https://skillicons.dev/icons?i=python" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/EDA-Data%20Analysis-blue?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Data-Visualization-orange?style=for-the-badge"/>
-</p>
-
-### Big Data Technologies
-
-<p>
-<img src="https://img.shields.io/badge/Apache%20Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black"/>
-<img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
-<img src="https://img.shields.io/badge/Apache%20Hive-FDEE21?style=for-the-badge&logo=apachehive&logoColor=black"/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-</p>
-
-### Tools & Platforms
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,mysql" />
-<img src="https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-</p>
-
----
-
-## 🚀 FEATURED PROJECTS
-
-| Project | Description | Technology |
+| Project | What it does | Stack |
 |---|---|---|
-| [Excel Sales Analysis](https://github.com/hk6200492-code/excel-sales-analysis) | Sales data analysis and business insights | Excel |
-| AI-Driven Customer Behavior Analysis | Big Data project concept focused on customer patterns | Big Data Analytics |
+| [**Cinematic 3D Portfolio**](https://hk6200492-code.github.io/harish9876-portfolio/) | Scroll-driven 3D portfolio with swarm-rebuild transitions and a hidden admin portal | HTML · CSS · JavaScript · WebGL-style animation |
+| **MANGANEX** | AI-powered manganese resource intelligence — reserve estimation and production forecasting from geological + satellite data | Python · ML · GIS · Satellite imagery |
+| **Student Misconception Detection** | OCR reads handwritten answers, fuzzy matching flags misconceptions, a local LLM writes student feedback | Python · Tesseract OCR · Ollama |
+| **Smart Placement Management** | Eligibility checks, placement-outcome prediction and preparation tracking for campus recruitment | Python · SQL |
+| [**SplitLens CSV Analytics**](https://github.com/hk6200492-code/splitlens-csv-analytics) | Interactive CSV tool that detects Simpson's paradox and measures group-membership prediction | JavaScript · Data viz |
+| [**LinkScope Call Quality**](https://github.com/hk6200492-code/linkscope-call-quality) | ML web app predicting video-call quality from speed, latency, jitter and packet loss | JavaScript · ML |
+| [**Excel Sales Analysis**](https://github.com/hk6200492-code/excel-sales-analysis) | Revenue/profit trends with cleaning, pivot tables and interactive dashboards | Excel |
 
 ---
 
-## 📊 GITHUB STATISTICS
+## Tech stack
+
+**Languages** — Python · SQL · Java · C
+
+**Data & ML** — Pandas · NumPy · Exploratory Data Analysis · Data Visualization · GIS · Machine Learning · Generative AI (Ollama) · Tesseract OCR
+
+**Big data & databases** — Hadoop · Apache Spark · MySQL · MongoDB
+
+**Tools** — Git · GitHub · VS Code · Excel · Power BI
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,mysql,java,c,git,github,vscode" alt="Tech stack icons" />
+</p>
+
+---
+
+## Certifications
+
+- **Python for Data Science** — IBM
+- **SQL for Data Science** — Coursera
+- **Hadoop Basics** — Great Learning
+
+## Beyond code
+
+- Event Organizer — Yuva Event Team, SRM Institute of Science and Technology
+- Media Team Member — Mediathon Event Team, SRM Institute of Science and Technology
+
+---
+
+## GitHub stats
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=hk6200492-code&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hk6200492-code&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=hk6200492-code&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=hk6200492-code&show_icons=true&theme=dark&hide_border=true&count_private=true" alt="GitHub stats" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hk6200492-code&layout=compact&theme=dark&hide_border=true" alt="Top languages" />
 
 </div>
 
 ---
 
-## 🧠 LEETCODE PROFILE
-
 <div align="center">
 
-<a href="https://leetcode.com/u/Tfnw0tfuKP/">
-<img src="https://leetcard.jacoblin.cool/Tfnw0tfuKP?theme=dark&font=Fira%20Code&ext=heatmap" width="90%" alt="LeetCode Statistics"/>
-</a>
+**Code · Analyze · Learn · Innovate**
 
-**Practice. Improve. Repeat.**
-
-[![LeetCode Profile](https://img.shields.io/badge/Visit%20My-LeetCode%20Profile-orange?style=for-the-badge&logo=leetcode)](https://leetcode.com/u/Tfnw0tfuKP/)
-
-</div>
-
----
-
-## 🎯 CURRENT GOALS
-
-- [ ] Improve Python programming skills.
-- [ ] Master SQL and database management.
-- [ ] Develop interactive Power BI dashboards.
-- [ ] Build real-world Data Analytics projects.
-- [ ] Learn Machine Learning fundamentals.
-- [ ] Secure a Data Analytics Internship.
-
----
-
-## 🤝 CONNECT WITH ME
-
-<div align="center">
-
-<a href="https://github.com/hk6200492-code">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/harishkumar-bda/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://leetcode.com/u/Tfnw0tfuKP/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
-
-<br/><br/>
-
-### 💡 CODE • ANALYZE • LEARN • INNOVATE
-
-**"Great things are built one line of code at a time."**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=00D9FF&height=100&section=footer" width="100%"/>
+[Portfolio](https://hk6200492-code.github.io/harish9876-portfolio/) · [LinkedIn](https://www.linkedin.com/in/harishkumar-bda/) · [LeetCode](https://leetcode.com/u/Tfnw0tfuKP/) · [Email](mailto:hk6200492@gmail.com)
 
 </div>
