@@ -43,6 +43,16 @@ open_to: [Internships, Entry-level Data Analyst roles, Real-world projects]
 
 ---
 
+## 🏆 Achievements
+
+1. **📊 Big Data Sales Analytics Pipeline** — ETL over 121,842 raw sales records → 118,756 clean orders, ₹374.7 Cr revenue analysis, RFM segmentation and 6-month forecasting with an interactive dashboard.
+2. **🔥 Daily AI Project Challenge** — one working AI project every day on GitHub (Day 01 Resume Skill Extractor, Day 02 Customer Churn Predictor done).
+3. **🌐 Cinematic 3D Portfolio** — live animated portfolio with swarm-rebuild transitions and hidden admin portal: https://hk6200492-code.github.io/harish9876-portfolio/
+4. **💼 LinkedIn Professional Profile** — complete pro profile with all 10 projects, skills and certifications, Open to Work for Data Analyst / Data Science Intern roles: https://www.linkedin.com/in/harishkumar-bda/
+5. **🟩 7 Contributions a Day** — every daily project ships as 7 meaningful commits (code, README, unit tests, sample output, chart, index, docs), all tested.
+
+---
+
 ## Tech stack
 
 **Languages** — Python · SQL · Java · C
